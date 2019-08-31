@@ -48,16 +48,6 @@ Esta es una aplicaciòn de Escritorio ideal para crear aplicaciones de Escritori
 
 ----
 
-# qdm-sqlite
-###Autor: @nextsigner
-### Aplicaciòn Compatible con: linux-osx-windows-android
-![Captura de pantalla de la Aplicación](https://github.com/nextsigner/qdm-sqlite/blob/master/screenshot.png?raw=true)
-Esta es una aplicaciòn de Escritorio ideal para crear aplicaciones de Escritorio Sqlite a los fines de aprender Còmo Qml/JavaScript operan con bases de datos Sqlite desde Unik. El uso de esta aplicaciones es libre bajo las licencias LGPL.
-### Repositorio GitHub
-[https://github.com/nextsigner/ritme](https://github.com/nextsigner/qdm-sqlite)
-
-----
-
 # unikast
 ### Autor: @nextsigner
 ### Aplicaciòn Compatible con: linux-osx-windows-android
