@@ -27,75 +27,55 @@ Esta es una aplicaciòn de Escritorio ideal para utilizar el Chat de La Web del 
 [https://github.com/nextsigner/ritme](https://github.com/nextsigner/unik-lwp-chat)
 
 
+# qdm-sqlite
+## Autor: @nextsigner
+## Aplicaciòn Compatible con: linux-osx-windows-android
+![Captura de pantalla de la Aplicación](https://github.com/nextsigner/qdm-sqlite/blob/master/screenshot.png?raw=true)
+Esta es una aplicaciòn de Escritorio ideal para crear aplicaciones de Escritorio Sqlite a los fines de aprender Còmo Qml/JavaScript operan con bases de datos Sqlite desde Unik. El uso de esta aplicaciones es libre bajo las licencias LGPL.
+[https://github.com/nextsigner/ritme](https://github.com/nextsigner/qdm-sqlite)
+
+# qdm-sqlite
+## Autor: @nextsigner
+## Aplicaciòn Compatible con: linux-osx-windows-android
+![Captura de pantalla de la Aplicación](https://github.com/nextsigner/qdm-sqlite/blob/master/screenshot.png?raw=true)
+Esta es una aplicaciòn de Escritorio ideal para crear aplicaciones de Escritorio Sqlite a los fines de aprender Còmo Qml/JavaScript operan con bases de datos Sqlite desde Unik. El uso de esta aplicaciones es libre bajo las licencias LGPL.
+[https://github.com/nextsigner/ritme](https://github.com/nextsigner/qdm-sqlite)
+
+# unikast
+## Autor: @nextsigner
+## Aplicaciòn Compatible con: linux-osx-windows-android
+![Captura de pantalla de la Aplicación](https://github.com/nextsigner/unikast/blob/master/screenshot.png?raw=true)
+Servidor para Ejecutar Còdigo Qml desde la aplicaciòn cliente UnikastClient. Para utilizar esta aplicaciòn es necesario ejecutar en el equipo local o remoto la aplicaciòn cliente que enviarà el còdigo QML. Hay que instalar el mòdulo de Unik Qml Engine UnikastClient dispobible es esta lista de aplicaciones. El uso de esta aplicaciones es libre bajo las licencias LGPL.
+[https://github.com/nextsigner/ritme](https://github.com/nextsigner/unikast)
+
+# unikastclient
+## Autor: @nextsigner
+## Aplicaciòn Compatible con: linux-osx-windows-android
+![Captura de pantalla de la Aplicación](https://github.com/nextsigner/unikastclient/blob/master/screenshot.png?raw=true)
+Editor de Còdigo Qml para Ejecutar en un Servidor Remoto. Para utilizar esta aplicaciòn es necesario ejecutar en el equipo local o remoto el servidor que recibirà el còdigo QML. Hay que instalar el mòdulo de Unik Qml Engine Unikast dispobible es esta lista de aplicaciones. El uso de esta aplicaciones es libre bajo las licencias LGPL.
+[https://github.com/nextsigner/ritme](https://github.com/nextsigner/unikastclient)
+
+# eldemente
+## Autor: @nextsigner
+## Aplicaciòn Compatible con: linux-osx-windows-android
+![Captura de pantalla de la Aplicación](https://github.com/nextsigner/eldemente/blob/master/screenshot.png?raw=true)
+Navegador Web para los Dementes. El uso de esta aplicaciones es libre bajo las licencias LGPL.
+[https://github.com/nextsigner/ritme](https://github.com/nextsigner/eldemente)
+
+# semitimes-a1
+## Autor: @nextsigner
+## Aplicaciòn Compatible con: linux-osx-windows-android
+![Captura de pantalla de la Aplicación](https://github.com/nextsigner/semitimes-a1/blob/master/screenshot.png?raw=true)
+Reloj Calendario QML creado para la lista de Aplicaciones QML disponibles para unik qml engine. El uso de esta aplicaciones es libre bajo las licencias LGPL.
+[https://github.com/nextsigner/ritme](https://github.com/nextsigner/semitimes-a1)
 
 
-<h2 item="item">
-Aprende Sqlite Simple con Qdm-Sqlite de Unik</h2>
-<h4>
-Autor: @nextsigner - Aplicaciòn Compatible con: linux-osx-windows</h4>
-<div class="separator" style="clear: both; text-align: center;">
-<a href="https://github.com/nextsigner/qdm-sqlite/blob/master/screenshot.png?raw=true" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="402" data-original-width="800" height="160" src="https://github.com/nextsigner/qdm-sqlite/blob/master/screenshot.png?raw=true" width="320" /></a></div>
-<div>
-<br /></div>
-Esta es una aplicaciòn de Escritorio ideal para crear aplicaciones de Escritorio Sqlite a los fines de aprender Còmo Qml/JavaScript operan con bases de datos Sqlite desde Unik. El uso de estaa aplicaciones es libre bajo las licencias LGPL.<br />
-<br />
-<h5 item="url">
-GitHub:&nbsp;<a href="https://github.com/nextsigner/qdm-sqlite">https://github.com/nextsigner/qdm-sqlite</a></h5>
-</div>
-<br />
-<br />
-<br />
-<div>
-<h2 item="item">
-unikast</h2>
-<h4>
-Autor: @nextsigner - Aplicaciòn Compatible con: linux-osx-windows</h4>
-<div class="separator" style="clear: both; text-align: center;">
-<a href="https://github.com/nextsigner/unikast/blob/master/screenshot.png?raw=true" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="402" data-original-width="800" height="160" src="https://github.com/nextsigner/unikast/blob/master/screenshot.png?raw=true" width="320" /></a></div>
-<div>
-<br /></div>
-Servidor para Ejecutar Còdigo Qml desde la aplicaciòn cliente UnikastClient. Para utilizar esta aplicaciòn es necesario ejecutar en el equipo local o remoto la aplicaciòn cliente que enviarà el còdigo QML. Hay que instalar el mòdulo de Unik Qml Engine UnikastClient dispobible es esta lista de aplicaciones.<br />
-<br />
-<h5 item="url">
-GitHub:&nbsp;<a href="https://github.com/nextsigner/unikast">https://github.com/nextsigner/unikast</a></h5>
-</div>
-<br />
-<br />
-<br />
-<div>
-<h2 item="item">
-unikastclient</h2>
-<h4>
-Autor: @nextsigner - Aplicaciòn Compatible con: linux-osx-windows</h4>
-<div class="separator" style="clear: both; text-align: center;">
-<a href="https://github.com/nextsigner/unikastclient/blob/master/screenshot.png?raw=true" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="402" data-original-width="800" height="160" src="https://github.com/nextsigner/unikastclient/blob/master/screenshot.png?raw=true" width="320" /></a></div>
-<div>
-<br /></div>
-Editor de Còdigo Qml para Ejecutar en un Servidor Remoto. Para utilizar esta aplicaciòn es necesario ejecutar en el equipo local o remoto el servidor que recibirà el còdigo QML. Hay que instalar el mòdulo de Unik Qml Engine Unikast dispobible es esta lista de aplicaciones.<br />
-<br />
-<h5 item="url">
-GitHub:&nbsp;<a href="https://github.com/nextsigner/unikastclient">https://github.com/nextsigner/unikastclient</a></h5>
-</div>
-<br />
-<br />
-<br />
-<div>
-<h2 item="item">
-eldemente</h2>
-<h4>
-Autor: @nextsigner - Aplicaciòn Compatible con: linux-osx-windows</h4>
-<div class="separator" style="clear: both; text-align: center;">
-<a href="https://github.com/nextsigner/eldemente/blob/master/screenshot.png?raw=true" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="402" data-original-width="800" height="160" src="https://github.com/nextsigner/eldemente/blob/master/screenshot.png?raw=true" width="320" /></a></div>
-<div>
-<br /></div>
-Navegador Web para los Dementes<br />
-<br />
-<h5 item="url">
-GitHub:&nbsp;<a href="https://github.com/nextsigner/eldemente">https://github.com/nextsigner/eldemente</a></h5>
-</div>
-<br />
-<br />
-<br />
+
+
+
+
+
+
 <h2 item="item">
 semitimes-a1</h2>
 <h4>
@@ -104,7 +84,7 @@ Autor: @nextsigner - Aplicaciòn Compatible con: linux-osx-windows-android</h4>
 <a href="https://raw.githubusercontent.com/nextsigner/semitimes-a1/master/screenshot.png" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="402" data-original-width="800" height="200" src="https://raw.githubusercontent.com/nextsigner/semitimes-a1/master/screenshot.png" width="400" /></a></div>
 <div>
 <br /></div>
-Reloj Calendario QML creado para la lista de Aplicaciones QML disponibles para unik qml engine.\nEste reloj està disponible en el formato UPK.
+\nEste reloj està disponible en el formato UPK.
 <br />
 <br />
 <h5 item="url">
