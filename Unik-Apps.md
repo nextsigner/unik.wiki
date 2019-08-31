@@ -1,16 +1,17 @@
-# ritme
-## Autor: @nextsigner
-## Aplicaciòn Compatible con: linux-osx-windows-android
+## ritme
+### Autor: @nextsigner
+### Aplicaciòn Compatible con: linux-osx-windows-android
 ![Captura de pantalla de la Aplicación](https://github.com/nextsigner/ritme/blob/master/screenshot.png?raw=true)
 Aplicaciòn para crear sequencias rìtmicas de sonido con instrumentos de percusiòn programados mediante nùmeros.
+### Repositorio GitHub
+[https://github.com/nextsigner/ritme](https://github.com/nextsigner/ritme)
 
-(Git:)[https://github.com/nextsigner/ritme](https://github.com/nextsigner/ritme)
-
-# espanish
-## Autor: @nextsigner
-## Aplicaciòn Compatible con: linux-osx-windows-android
+## espanish
+### Autor: @nextsigner
+### Aplicaciòn Compatible con: linux-osx-windows-android
 ![Captura de pantalla de la Aplicación](https://github.com/nextsigner/espanish/blob/master/screenshot.png?raw=true)
 Esta es una aplicaciòn que permite oir las sìlabas en español desde un texto para practicar la pronunciaciòn. Este programa es de uso libre y gratuito.
+### Repositorio GitHub
 [https://github.com/nextsigner/ritme](https://github.com/nextsigner/espanish)
 
 # qmlandia
