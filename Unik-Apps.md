@@ -6,7 +6,7 @@ Aplicaciòn para crear sequencias rìtmicas de sonido con instrumentos de percus
 ### Repositorio GitHub
 [https://github.com/nextsigner/ritme](https://github.com/nextsigner/ritme)
 
-<HR>
+----
 
 # espanish
 ### Autor: @nextsigner
@@ -16,6 +16,8 @@ Esta es una aplicaciòn que permite oir las sìlabas en español desde un texto 
 ### Repositorio GitHub
 [https://github.com/nextsigner/ritme](https://github.com/nextsigner/espanish)
 
+----
+
 # qmlandia
 ### Autor: @nextsigner
 ### Aplicaciòn Compatible con: linux-osx-windows-android
@@ -23,6 +25,8 @@ Esta es una aplicaciòn que permite oir las sìlabas en español desde un texto 
 Este tutorial està en desarrollo. En principio està pensado para QML y conforme sea necesario se irà orientando a ser un tutorial QML para Unik QML Engine.
 ### Repositorio GitHub
 [https://github.com/nextsigner/ritme](https://github.com/nextsigner/espanish)
+
+----
 
 # Chat LWP
 ### Autor: @nextsigner
@@ -32,6 +36,7 @@ Esta es una aplicaciòn de Escritorio ideal para utilizar el Chat de La Web del 
 ### Repositorio GitHub
 [https://github.com/nextsigner/ritme](https://github.com/nextsigner/unik-lwp-chat)
 
+----
 
 # qdm-sqlite
 ### Autor: @nextsigner
@@ -40,6 +45,8 @@ Esta es una aplicaciòn de Escritorio ideal para utilizar el Chat de La Web del 
 Esta es una aplicaciòn de Escritorio ideal para crear aplicaciones de Escritorio Sqlite a los fines de aprender Còmo Qml/JavaScript operan con bases de datos Sqlite desde Unik. El uso de esta aplicaciones es libre bajo las licencias LGPL.
 ### Repositorio GitHub
 [https://github.com/nextsigner/ritme](https://github.com/nextsigner/qdm-sqlite)
+
+----
 
 # qdm-sqlite
 ###Autor: @nextsigner
@@ -49,6 +56,8 @@ Esta es una aplicaciòn de Escritorio ideal para crear aplicaciones de Escritori
 ### Repositorio GitHub
 [https://github.com/nextsigner/ritme](https://github.com/nextsigner/qdm-sqlite)
 
+----
+
 # unikast
 ### Autor: @nextsigner
 ### Aplicaciòn Compatible con: linux-osx-windows-android
@@ -56,6 +65,8 @@ Esta es una aplicaciòn de Escritorio ideal para crear aplicaciones de Escritori
 Servidor para Ejecutar Còdigo Qml desde la aplicaciòn cliente UnikastClient. Para utilizar esta aplicaciòn es necesario ejecutar en el equipo local o remoto la aplicaciòn cliente que enviarà el còdigo QML. Hay que instalar el mòdulo de Unik Qml Engine UnikastClient dispobible es esta lista de aplicaciones. El uso de esta aplicaciones es libre bajo las licencias LGPL.
 ### Repositorio GitHub
 [https://github.com/nextsigner/ritme](https://github.com/nextsigner/unikast)
+
+----
 
 # unikastclient
 ### Autor: @nextsigner
@@ -65,6 +76,8 @@ Editor de Còdigo Qml para Ejecutar en un Servidor Remoto. Para utilizar esta ap
 ### Repositorio GitHub
 [https://github.com/nextsigner/ritme](https://github.com/nextsigner/unikastclient)
 
+----
+
 # eldemente
 ### Autor: @nextsigner
 ### Aplicaciòn Compatible con: linux-osx-windows-android
@@ -72,6 +85,8 @@ Editor de Còdigo Qml para Ejecutar en un Servidor Remoto. Para utilizar esta ap
 Navegador Web para los Dementes. El uso de esta aplicaciones es libre bajo las licencias LGPL.
 ### Repositorio GitHub
 [https://github.com/nextsigner/ritme](https://github.com/nextsigner/eldemente)
+
+----
 
 # semitimes-a1
 ### Autor: @nextsigner
@@ -81,6 +96,8 @@ Reloj Calendario QML creado para la lista de Aplicaciones QML disponibles para u
 ### Repositorio GitHub
 [https://github.com/nextsigner/ritme](https://github.com/nextsigner/semitimes-a1)
 
+----
+
 # semitimes-m1
 ### Autor: @nextsigner
 ### Aplicaciòn Compatible con: linux-osx-windows-android
@@ -88,6 +105,8 @@ Reloj Calendario QML creado para la lista de Aplicaciones QML disponibles para u
 Primer Reloj QML creado para la lista de Aplicaciones QML disponibles para unik qml engine. El uso de esta aplicaciones es libre bajo las licencias LGPL.
 ### Repositorio GitHub
 [https://github.com/nextsigner/ritme](https://github.com/nextsigner/semitimes-m1)
+
+----
 
 # futurock
 ### Autor: @nextsigner
@@ -97,6 +116,8 @@ Navegador Web para los oyentes de FutuRock. El uso de esta aplicaciones es libre
 ### Repositorio GitHub
 [https://github.com/nextsigner/ritme](https://github.com/nextsigner/futurock)
 
+----
+
 # Navegador Web RickyPapi
 ### Autor: @nextsigner
 ### Aplicaciòn Compatible con: linux-osx-windows
@@ -105,6 +126,7 @@ Navegador Web para los Rickytos. Seguidores de @matiasponce_yt. El uso de esta a
 ### Repositorio GitHub
 [https://github.com/nextsigner/ritme](https://github.com/nextsigner/rickypapi)
 
+----
 
 # Tu puedes publicar aquí tu aplicación Qml!
 
