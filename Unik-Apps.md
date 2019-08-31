@@ -6,7 +6,7 @@ Aplicaciòn para crear sequencias rìtmicas de sonido con instrumentos de percus
 ### Repositorio GitHub
 [https://github.com/nextsigner/ritme](https://github.com/nextsigner/ritme)
 
--
+----
 
 # espanish
 ### Autor: @nextsigner
