@@ -1,12 +1,9 @@
 
-# unik document
-
-<code>
-//Funciones del OS
+## Funciones del OS
 int getScreenWidth();
 int getScreenHeight();
 
-//Funciones del Sistema Unik
+## Unik System Functions
 QString getUnikProperty(const QByteArray propertyName);
 void setUnikStartSettings(const QString params);
 QList<QString> getUnikStartSetting();
@@ -40,7 +37,7 @@ void setProperty(const QString name, const QVariant &value);
 QVariant getProperty(const QString name);
 bool isRPI();
 
-//Funciones Network
+## Network Functions
 QByteArray getHttpFile(QByteArray url);
 void httpReadyRead();
 bool downloadZipFile(QByteArray url, QByteArray ubicacion);
@@ -50,7 +47,7 @@ void downloadProgress(qint64 bytesSend, qint64 bytesTotal);
 void sendFinished();
 bool startWSS(QByteArray ip,  int port, QByteArray serverName);
 
-//Funciones Sqlite
+## Sqlite Function
 bool sqliteInit(QString pathName);
 bool sqlQuery(QString query);
 QList<QObject *> getSqlData(QString query);
@@ -58,7 +55,7 @@ bool mysqlInit(QString hostName, QString dataBaseName, QString userName, QString
 void setMySqlDatabase(QString databaseName, int firtOrSecondDB);
 void sqliteClose();
 
-//Funciones de Sistema de Archivos
+## File Systems Funcions
 void cd(QString folder);
 QString currentFolderPath();
 QString currentFolderName();
@@ -73,4 +70,4 @@ bool fileExist(QByteArray fileName);
 QByteArray base64ToByteArray(const QByteArray data);
 QByteArray byteArrayToBase64(const QByteArray data);
 QByteArray uCompressed(const QByteArray data);
-</code>
+
