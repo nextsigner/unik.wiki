@@ -1,85 +1,34 @@
-<h1 item="tit">
-Aplicaciones Disponible en GitHub.com
-</h1>
-<div>
-<br />
-<br />
-<br />
-<h2 item="item">
-ritme
-</h2>
-<h4>
-Autor: @nextsigner - Aplicaciòn Compatible con: linux-osx-windows-android</h4>
-<div class="separator" style="clear: both; text-align: center;">
-<a href="https://github.com/nextsigner/ritme/blob/master/screenshot.png?raw=true" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="402" data-original-width="800" height="160" src="https://github.com/nextsigner/ritme/blob/master/screenshot.png?raw=true" width="320" /></a></div>
-<div>
-<br /></div>
+# ritme
+## Autor: @nextsigner
+## Aplicaciòn Compatible con: linux-osx-windows-android
+![Captura de pantalla de la Aplicación](https://github.com/nextsigner/ritme/blob/master/screenshot.png?raw=true)
 Aplicaciòn para crear sequencias rìtmicas de sonido con instrumentos de percusiòn programados mediante nùmeros.
-<br />
-<h5 item="url">
-GitHub: <a href="https://github.com/nextsigner/ritme">https://github.com/nextsigner/ritme</a></h5>
-<br />
-<br />
-<br /></div>
-<div>
-<br />
-<br />
-<br />
-<h2 item="item">
-espanish
-</h2>
-<h4>
-Autor: @nextsigner - Aplicaciòn Compatible con: linux-osx-windows</h4>
-<div class="separator" style="clear: both; text-align: center;">
-<a href="https://github.com/nextsigner/espanish/blob/master/screenshot.png?raw=true" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="402" data-original-width="800" height="160" src="https://github.com/nextsigner/espanish/blob/master/screenshot.png?raw=true" width="320" /></a></div>
-<div>
-<br /></div>
-Aplicaciòn para practicar Español creada por @nextsigner
-<br />
-<br />
-Esta es una aplicaciòn que permite oir las sìlabas en español desde un texto para practicar la pronunciaciòn. Este programa es de uso libre y gratuito.<br />
-<h5 item="url">
-GitHub: <a href="https://github.com/nextsigner/espanish">https://github.com/nextsigner/espanish</a></h5>
-<br />
-<br />
-<br /></div>
-<h2 item="item">
-qmlandia
-</h2>
-<h4>
-Autor: @nextsigner - Aplicaciòn Compatible con: linux-osx-windows-android</h4>
-<div class="separator" style="clear: both; text-align: center;">
-<a href="https://github.com/nextsigner/qmlandia/blob/master/screenshot.png?raw=true" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="402" data-original-width="800" height="160" src="https://github.com/nextsigner/qmlandia/blob/master/screenshot.png?raw=true" width="320" /></a></div>
-<div>
-<br /></div>
-Tutorial Qmlcreado por @nextsigner
-<br />
-<br />
-Este tutorial està en desarrollo. En principio està pensado para QML y conforme sea necesario se irà orientando a ser un tutorial QML para Unik QML Engine.<br />
-<h5 item="url">
-GitHub: <a href="https://github.com/nextsigner/qmlandia">https://github.com/nextsigner/qmlandia</a></h5>
-<div>
-<br />
-<br />
-<br />
-<div>
-<h2 item="item">
-Chat LWP</h2>
-<h4>
-Autor: @nextsigner - Aplicaciòn Compatible con: linux-osx-windows</h4>
-<div class="separator" style="clear: both; text-align: center;">
-<a href="https://github.com/nextsigner/unik-lwp-chat/blob/master/sreenshot.png?raw=true" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="402" data-original-width="800" height="160" src="https://github.com/nextsigner/unik-lwp-chat/blob/master/sreenshot.png?raw=true" width="320" /></a></div>
-<div>
-<br /></div>
-Esta es una aplicaciòn de Escritorio ideal para utilizar el Chat de La Web del Programador sin necesidad de utilizar un navegador web convencional. Esta es una aplicaciòn o mòdulo hyper ligero para ejecutar como aplicaciòn anidada dentro de Unik.<br />
-<br />
-<h5 item="url">
-GitHub:&nbsp;<a href="https://github.com/nextsigner/unik-lwp-chat">https://github.com/nextsigner/unik-lwp-chat</a></h5>
-</div>
-<br />
-<br />
-<br />
-<div>
+[https://github.com/nextsigner/ritme](https://github.com/nextsigner/ritme)
+
+# espanish
+## Autor: @nextsigner
+## Aplicaciòn Compatible con: linux-osx-windows-android
+![Captura de pantalla de la Aplicación](https://github.com/nextsigner/espanish/blob/master/screenshot.png?raw=true)
+Esta es una aplicaciòn que permite oir las sìlabas en español desde un texto para practicar la pronunciaciòn. Este programa es de uso libre y gratuito.
+[https://github.com/nextsigner/ritme](https://github.com/nextsigner/espanish)
+
+# qmlandia
+## Autor: @nextsigner
+## Aplicaciòn Compatible con: linux-osx-windows-android
+![Captura de pantalla de la Aplicación](https://github.com/nextsigner/qmlandia/blob/master/screenshot.png?raw=true)
+Este tutorial està en desarrollo. En principio està pensado para QML y conforme sea necesario se irà orientando a ser un tutorial QML para Unik QML Engine.
+[https://github.com/nextsigner/ritme](https://github.com/nextsigner/espanish)
+
+# Chat LWP
+## Autor: @nextsigner
+## Aplicaciòn Compatible con: linux-osx-windows-android
+![Captura de pantalla de la Aplicación](https://github.com/nextsigner/unik-lwp-chat/blob/master/screenshot.png?raw=true)
+Esta es una aplicaciòn de Escritorio ideal para utilizar el Chat de La Web del Programador sin necesidad de utilizar un navegador web convencional. Esta es una aplicaciòn o mòdulo hyper ligero para ejecutar como aplicaciòn anidada dentro de Unik.
+[https://github.com/nextsigner/ritme](https://github.com/nextsigner/unik-lwp-chat)
+
+
+
+
 <h2 item="item">
 Aprende Sqlite Simple con Qdm-Sqlite de Unik</h2>
 <h4>
