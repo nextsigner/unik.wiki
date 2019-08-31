@@ -3,7 +3,8 @@
 ## Aplicaciòn Compatible con: linux-osx-windows-android
 ![Captura de pantalla de la Aplicación](https://github.com/nextsigner/ritme/blob/master/screenshot.png?raw=true)
 Aplicaciòn para crear sequencias rìtmicas de sonido con instrumentos de percusiòn programados mediante nùmeros.
-[https://github.com/nextsigner/ritme](https://github.com/nextsigner/ritme)
+
+(Git:)[https://github.com/nextsigner/ritme](https://github.com/nextsigner/ritme)
 
 # espanish
 ## Autor: @nextsigner
