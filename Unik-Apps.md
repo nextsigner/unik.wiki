@@ -69,83 +69,31 @@ Navegador Web para los Dementes. El uso de esta aplicaciones es libre bajo las l
 Reloj Calendario QML creado para la lista de Aplicaciones QML disponibles para unik qml engine. El uso de esta aplicaciones es libre bajo las licencias LGPL.
 [https://github.com/nextsigner/ritme](https://github.com/nextsigner/semitimes-a1)
 
+# semitimes-m1
+## Autor: @nextsigner
+## Aplicaciòn Compatible con: linux-osx-windows-android
+![Captura de pantalla de la Aplicación](https://github.com/nextsigner/semitimes-m1/blob/master/screenshot.png?raw=true)
+Primer Reloj QML creado para la lista de Aplicaciones QML disponibles para unik qml engine. El uso de esta aplicaciones es libre bajo las licencias LGPL.
+[https://github.com/nextsigner/ritme](https://github.com/nextsigner/semitimes-m1)
+
+# futurock
+## Autor: @nextsigner
+## Aplicaciòn Compatible con: linux-osx-windows
+![Captura de pantalla de la Aplicación](https://github.com/nextsigner/futurock/blob/master/screenshot.png?raw=true)
+Navegador Web para los oyentes de FutuRock. El uso de esta aplicaciones es libre bajo las licencias LGPL.
+[https://github.com/nextsigner/ritme](https://github.com/nextsigner/futurock)
+
+# Navegador Web RickyPapi
+## Autor: @nextsigner
+## Aplicaciòn Compatible con: linux-osx-windows
+![Captura de pantalla de la Aplicación](https://github.com/nextsigner/rickypapi/blob/master/screenshot.png?raw=true)
+Navegador Web para los Rickytos. Seguidores de @matiasponce_yt. El uso de esta aplicaciones es libre bajo las licencias LGPL.
+[https://github.com/nextsigner/ritme](https://github.com/nextsigner/rickypapi)
 
 
+# Tu puedes publicar aquí tu aplicación Qml!
 
-
-
-
-
-<h2 item="item">
-semitimes-a1</h2>
-<h4>
-Autor: @nextsigner - Aplicaciòn Compatible con: linux-osx-windows-android</h4>
-<div class="separator" style="clear: both; text-align: center;">
-<a href="https://raw.githubusercontent.com/nextsigner/semitimes-a1/master/screenshot.png" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="402" data-original-width="800" height="200" src="https://raw.githubusercontent.com/nextsigner/semitimes-a1/master/screenshot.png" width="400" /></a></div>
-<div>
-<br /></div>
-\nEste reloj està disponible en el formato UPK.
-<br />
-<br />
-<h5 item="url">
-GitHub:&nbsp;<a href="https://raw.githubusercontent.com/nextsigner/semitimes/master/semitimes_year.upk">https://raw.githubusercontent.com/nextsigner/semitimes/master/semitimes_year.upk</a></h5>
-</div>
-<div>
-<br />
-<br />
-<br />
-<h2 item="item">
-semitimes</h2>
-<h4>
-Autor: @nextsigner - Aplicaciòn Compatible con: linux-osx-windows-android</h4>
-<div class="separator" style="clear: both; text-align: center;">
-<a href="https://github.com/nextsigner/semitimes-m1/blob/master/screenshot.png?raw=true" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="402" data-original-width="800" height="160" src="https://github.com/nextsigner/semitimes-m1/blob/master/screenshot.png?raw=true" width="320" /></a></div>
-<div>
-<br /></div>
-Primer Reloj QML creado para la lista de Aplicaciones QML disponibles para unik qml engine.<br />
-<br />
-<h5 item="url">
-GitHub:&nbsp;<a href="https://github.com/nextsigner/semitimes/tree/master/semitimes_m1">https://github.com/nextsigner/semitimes/tree/master/semitimes_m1</a></h5>
-</div>
-<div>
-<br />
-<br />
-<br />
-<h2 item="item">
-futurock</h2>
-<h4>
-Autor: @nextsigner - Aplicaciòn Compatible con: linux-osx-windows</h4>
-<div class="separator" style="clear: both; text-align: center;">
-<a href="https://github.com/nextsigner/futurock/blob/master/screenshot.png?raw=true" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="402" data-original-width="800" height="160" src="https://github.com/nextsigner/futurock/blob/master/screenshot.png?raw=true" width="320" /></a></div>
-<div>
-<br /></div>
-Navegador Web para los oyentes de FutuRock<br />
-<br />
-<br />
-<br />
-<br />
-<h5 item="url">
-GitHub:&nbsp;<a href="https://github.com/nextsigner/futurock">https://github.com/nextsigner/futurock</a></h5>
-</div>
-<div>
-<h2 item="item">
-Navegador Web RickyPapi</h2>
-<h4>
-Autor: @nextsigner - Aplicaciòn Compatible con: linux-osx-windows</h4>
-<div class="separator" style="clear: both; text-align: center;">
-<a href="https://github.com/nextsigner/rickypapi/blob/master/screenshot.png?raw=true" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="402" data-original-width="800" height="160" src="https://github.com/nextsigner/rickypapi/blob/master/screenshot.png?raw=true" width="320" /></a></div>
-<div>
-<br /></div>
-Navegador Web para los Rickytos. Seguidores de @matiasponce_yt.<br />
-<br />
-<h5 item="url">
-GitHub:&nbsp;<a href="https://github.com/nextsigner/rickypapi">https://github.com/nextsigner/rickypapi</a></h5>
-</div>
-<div>
-<br /></div>
-<hr />
-<h3 item="pie">
-</h3>
-<h3 item="pie">
-Si quieres publicar tu Aplicaciòn en esta lista, comunìcate con nextsigner@gmail.com
-</h3>
+Si quieres publicar tu Aplicaciòn en esta lista puedes hacerlo comunicándote por los siguientes medios:
+## E-Mail: nextsigner@gmail.com
+## Twitter: @nextsigner
+## Whatsapp: +54 11 3802 4370
