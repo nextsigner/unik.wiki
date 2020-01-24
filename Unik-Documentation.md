@@ -12,7 +12,7 @@ Example: For run the main.qml and others qml files from a local folder, this com
 Run: unik.exe -folder=C:/remoteFolder
 
 
-## 1.2 -remoteFolder in reparation
+## 1.2 -remoteFolder
 This parameter to be used for download and make a qml folder files and run your app downloaded if main.qml exist into this remote folder.
 Require: 3 parameters
 Issue: unik.exe -remoteFolder [remote-qml-folder-location] [string array files split by "main.qml|file2.qml|file3.qml"] [local-qml-folder-location-to-make-if-not-exist]
