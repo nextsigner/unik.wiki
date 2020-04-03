@@ -1,3 +1,13 @@
+# taekwondo
+### Autor: @nextsigner
+### Aplicaciòn Compatible con: windows-linux-macos
+![Captura de pantalla de la Aplicación](https://github.com/nextsigner/taekwondo/blob/master/screenshot.png?raw=true)
+Aplicaciòn para la gestión de folios de alumnos de Taekwondo.
+### Repositorio GitHub
+[https://github.com/nextsigner/taekwondo](https://github.com/nextsigner/taekwondo)
+
+----
+
 # whatsapp web auto speak
 ### Autor: @nextsigner
 ### Aplicaciòn Compatible con: linux
