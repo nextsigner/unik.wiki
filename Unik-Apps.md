@@ -8,9 +8,9 @@ Aplicaciòn para la gestión de folios de alumnos de Taekwondo.
 
 ----
 
-# whatsapp-web-auto-speak
+# whatsapp web auto speak
 ### Autor: @nextsigner
-### Aplicaciòn Compatible con: linux
+### Aplicaciòn Compatible con: linux-windows
 ![Captura de pantalla de la Aplicación](https://github.com/nextsigner/wwas/blob/master/screenshot.png?raw=true)
 Aplicaciòn para escuchar los mensajes de audio de Whatsapp de manera automática.
 ### Repositorio GitHub
