@@ -3,7 +3,8 @@
 For GNU/Linux you can run Unik Qml Engine with a AppImage file. This method not require installation.
 
 [Download Unik for GNU/Linux 64bit](https://www.opencode.net/nextsigner/unik/raw/master/unik_v4.10.11-x86_64.AppImage?inline=false)
-<b>Note</b>: For install this application run this command line.
+
+Note: For install this application run this command line.
 $: sudo unik_v4.xx.xx.AppImage -install
 Replace the "x" letter with the current number version of application downloaded.
 
@@ -42,14 +43,11 @@ Here is the link to join the Google Play program. With this link you can join ou
 
 [Download unik 4 for Android arm64-v8a](https://www.opencode.net/nextsigner/unik/raw/master/unik_v4.10.12_arm64-v8a.apk?inline=false)
 
-<a class="boton1" href="https://www.opencode.net/nextsigner/unik/raw/master/unik_v4.10.12_x86.apk?inline=false">Download unik 4 for Android x86&nbsp;</a><br />
-<br />
-<a class="boton1" href="https://www.opencode.net/nextsigner/unik/raw/master/unik_v4.10.12_x86_64.apk?inline=false">Download unik 4 for Android x86_64</a><br />
-<br />
-<h2>
-All installers repository</h2>
-All unik installers are hosted on OpenDesktop.org to whom we thank you for your great collaboration and support for OpenSource projects.<br />
-<br />
-<a class="boton1" href="https://git.opendesktop.org/nextsigner/unik">OpenDesktop GitLab Repository</a><br />
-<br />
-<br />
+[Download unik 4 for Android x86](https://www.opencode.net/nextsigner/unik/raw/master/unik_v4.10.12_x86.apk?inline=false)
+
+[Download unik 4 for Android x86_64](https://www.opencode.net/nextsigner/unik/raw/master/unik_v4.10.12_x86_64.apk?inline=false)
+
+## All installers repository
+All unik installers are hosted on OpenDesktop.org to whom we thank you for your great collaboration and support for OpenSource projects.
+
+[OpenDesktop GitLab Repository](https://git.opendesktop.org/nextsigner/unik)
