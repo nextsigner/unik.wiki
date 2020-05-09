@@ -1,3 +1,13 @@
+# jiclock
+### Autor: @nextsigner
+### Aplicaciòn Compatible con: windows-linux-macos-android
+![Captura de pantalla de la Aplicación](https://github.com/nextsigner/jiclock/blob/master/screenshot.png?raw=true)
+Aplicaciòn para recordatorio de actividades pendientes. Utiliza la voz del sistema operativo como alarma.
+### Repositorio GitHub
+[https://github.com/nextsigner/taekwondo](https://github.com/nextsigner/jiclock)
+
+----
+
 # taekwondo
 ### Autor: @nextsigner
 ### Aplicaciòn Compatible con: windows-linux-macos
