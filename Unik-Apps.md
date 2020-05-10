@@ -11,7 +11,7 @@ Aplicaciòn para recordatorio de actividades pendientes. Utiliza la voz del sist
 # taekwondo
 ### Autor: liviercamarena
 ### Aplicaciòn Compatible con: windows-linux-macos
-![Captura de pantalla de la Aplicación](https://github.com/nextsigner/taekwondo/blob/master/screenshot.png?raw=true)
+![Captura de pantalla de la Aplicación](https://github.com/nextsigner/taekwondo/blob/master/screenshot.png?raw=true&r=35565465)
 Aplicaciòn para la gestión de folios de alumnos de Taekwondo.
 ### Repositorio GitHub
 [https://github.com/nextsigner/taekwondo](https://github.com/nextsigner/taekwondo)
