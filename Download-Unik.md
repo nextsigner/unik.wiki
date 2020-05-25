@@ -2,7 +2,7 @@
 
 For GNU/Linux you can run Unik Qml Engine with a AppImage file. This method not require installation.
 
-[Download Unik for GNU/Linux 64bit](https://www.opencode.net/nextsigner/unik/raw/master/unik_v4.10.11-x86_64.AppImage?inline=false)
+[Download Unik for GNU/Linux 64bit](https://www.opencode.net/nextsigner/unik/raw/master/unik_v4.11.1-x86_64.AppImage?inline=false)
 
 Note: For install this application run this command line.
 $: sudo unik_v4.xx.xx.AppImage -install
