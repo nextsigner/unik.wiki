@@ -12,7 +12,7 @@ Replace the "x" letter with the current number version of application downloaded
 
 For Windows Systems you can install this Unik Qml Engine 32bit for Windows 7/8/10 32 and 64 bit
 
-[Download unik 4 for Windows 32/64 bit](https://www.opencode.net/nextsigner/unik/raw/master/install_unik_win_32bit_v4.20.0.exe?inline=false)
+[Download unik 4 for Windows 32/64 bit](http://nextsigner.github.io/mercurio_server_redir.html?link=http://66.97.41.234:8081/files/install_unik_win_32bit_v4.37.2.exe)
 
 Note: This application require vcredist_x86.exe installed in your Windows System.
 
