@@ -1,3 +1,13 @@
+# Mercurio
+### Autor: @nextsigner
+### Aplicaciòn Compatible con: windows-linux-macos-android
+![Captura de pantalla de la Aplicación](https://github.com/nextsigner/mercurio/blob/master/screenshot.png?raw=true)
+Aplicación de Astrología. Sirve para crear Cantas Natales y para aprender Astrología.
+### Repositorio GitHub
+[https://github.com/nextsigner/taekwondo](https://github.com/nextsigner/mercurio)
+
+----
+
 # jiclock
 ### Autor: @nextsigner
 ### Aplicaciòn Compatible con: windows-linux-macos-android
